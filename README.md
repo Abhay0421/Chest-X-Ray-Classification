@@ -1,4 +1,4 @@
-# Mini Project
+# Machine learning Project Based on the CNN Model
 
 This repository contains a Jupyter Notebook and a Python script version of the project.
 
